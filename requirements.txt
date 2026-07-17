@@ -1,0 +1,7 @@
+python-telegram-bot[job-queue,webhooks]==22.8
+httpx==0.28.1
+Pillow==12.3.0
+cryptography==48.0.1
+psycopg[binary]>=3.2,<3.4
+redis>=5.2,<6.0
+sentry-sdk>=2.30,<3
